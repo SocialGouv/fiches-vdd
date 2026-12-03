@@ -1,3 +1,10 @@
+# [2.1932.0](https://github.com/SocialGouv/fiches-vdd/compare/v2.1931.0...v2.1932.0) (2026-12-03)
+
+
+### Features
+
+* **data:** 20261203_1922 update ([8df507f](https://github.com/SocialGouv/fiches-vdd/commit/8df507fe13c38f31d60a4ddb5c93694cf06ee0a6))
+
 # [2.1931.0](https://github.com/SocialGouv/fiches-vdd/compare/v2.1930.0...v2.1931.0) (2026-12-02)
 
 
